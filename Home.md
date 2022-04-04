@@ -1,1 +1,5 @@
-Welcome to the Bonie-Hong wiki!
+# 根据右边的目录查看Wiki
+# 游戏模式
+目前有两种模式，
+1. 普通模式
+2. 猎人模式
